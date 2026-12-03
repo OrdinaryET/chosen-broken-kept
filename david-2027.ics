@@ -1,0 +1,488 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Holy Word Church//Chosen Broken Kept 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chosen\, Broken\, Kept (Bible Study)
+X-WR-TIMEZONE:Pacific/Auckland
+X-WR-CALDESC:Holy Word Church English Service Working Adults Bible Study 2027
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Pacific/Auckland
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+1200
+TZOFFSETTO:+1300
+TZNAME:NZDT
+DTSTART:19700927T020000
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+1300
+TZOFFSETTO:+1200
+TZNAME:NZST
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s1@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270212T194500
+DTEND;TZID=Pacific/Auckland:20270212T211500
+SUMMARY:Bible Study 1: The Boy Nobody Invited
+DESCRIPTION:Session 1 of 20: The Boy Nobody Invited\nStory: 1 Samuel 16:1
+ –13 (NIV)\nPsalm: Psalm 139:1–6\, 13–18\n\nStudy notes: https://ord
+ inaryet.github.io/chosen-broken-kept/#s1
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The Boy Nobody Invited. Read 1 Samuel 1
+ 6:1–13 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s2@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270226T194500
+DTEND;TZID=Pacific/Auckland:20270226T211500
+SUMMARY:Bible Study 2: Whose Battle Is It?
+DESCRIPTION:Session 2 of 20: Whose Battle Is It?\nStory: 1 Samuel 17:32
+ –50 (NIV)\nPsalm: Psalm 27\n\nStudy notes: https://ordinaryet.github.io
+ /chosen-broken-kept/#s2
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Whose Battle Is It?. Read 1 Samuel 17:3
+ 2–50 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s3@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270312T194500
+DTEND;TZID=Pacific/Auckland:20270312T211500
+SUMMARY:Bible Study 3: The Prince Who Gave Away His Robe
+DESCRIPTION:Session 3 of 20: The Prince Who Gave Away His Robe\nStory: 1 
+ Samuel 18:1–16 (NIV)\nPsalm: Psalm 133\n\nStudy notes: https://ordinary
+ et.github.io/chosen-broken-kept/#s3
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The Prince Who Gave Away His Robe. Read
+  1 Samuel 18:1–16 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s4@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270319T194500
+DTEND;TZID=Pacific/Auckland:20270319T211500
+SUMMARY:Bible Study 4: Out Through the Window
+DESCRIPTION:Session 4 of 20: Out Through the Window\nStory: 1 Samuel 19:1
+ –18 (NIV)\nPsalm: Psalm 59\n\nStudy notes: https://ordinaryet.github.io
+ /chosen-broken-kept/#s4
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Out Through the Window. Read 1 Samuel 1
+ 9:1–18 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s5@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270409T194500
+DTEND;TZID=Pacific/Auckland:20270409T211500
+SUMMARY:Bible Study 5: The Corner of a Robe
+DESCRIPTION:Session 5 of 20: The Corner of a Robe\nStory: 1 Samuel 24:1
+ –15 (NIV)\nPsalm: Psalm 57\n\nStudy notes: https://ordinaryet.github.io
+ /chosen-broken-kept/#s5
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The Corner of a Robe. Read 1 Samuel 24:
+ 1–15 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s6@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270430T194500
+DTEND;TZID=Pacific/Auckland:20270430T211500
+SUMMARY:Bible Study 6: Stopped on the Road
+DESCRIPTION:Session 6 of 20: Stopped on the Road\nStory: 1 Samuel 25:2–
+ 35 (NIV)\nPsalm: Psalm 141\n\nStudy notes: https://ordinaryet.github.io/c
+ hosen-broken-kept/#s6
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Stopped on the Road. Read 1 Samuel 25:2
+ –35 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s7@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270514T194500
+DTEND;TZID=Pacific/Auckland:20270514T211500
+SUMMARY:Bible Study 7: A Spear and a Water Jug
+DESCRIPTION:Session 7 of 20: A Spear and a Water Jug\nStory: 1 Samuel 26:
+ 1–12 (NIV)\nPsalm: Psalm 54\n\nStudy notes: https://ordinaryet.github.i
+ o/chosen-broken-kept/#s7
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: A Spear and a Water Jug. Read 1 Samuel 
+ 26:1–12 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s8@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270528T194500
+DTEND;TZID=Pacific/Auckland:20270528T211500
+SUMMARY:Bible Study 8: When the Ashes Are Still Warm
+DESCRIPTION:Session 8 of 20: When the Ashes Are Still Warm\nStory: 1 Samu
+ el 30:1–20 (NIV)\nPsalm: Psalm 62\n\nStudy notes: https://ordinaryet.gi
+ thub.io/chosen-broken-kept/#s8
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: When the Ashes Are Still Warm. Read 1 S
+ amuel 30:1–20 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s9@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270611T194500
+DTEND;TZID=Pacific/Auckland:20270611T211500
+SUMMARY:Bible Study 9: Thirty Years Old and Finally King
+DESCRIPTION:Session 9 of 20: Thirty Years Old and Finally King\nStory: 2 
+ Samuel 5:1–12 (NIV)\nPsalm: Psalm 21\n\nStudy notes: https://ordinaryet
+ .github.io/chosen-broken-kept/#s9
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Thirty Years Old and Finally King. Read
+  2 Samuel 5:1–12 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s10@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270618T194500
+DTEND;TZID=Pacific/Auckland:20270618T211500
+SUMMARY:Bible Study 10: Uzzah's Hand and David's Dance
+DESCRIPTION:Session 10 of 20: Uzzah's Hand and David's Dance\nStory: 2 Sa
+ muel 6:1–15 (NIV)\nPsalm: Psalm 24\n\nStudy notes: https://ordinaryet.g
+ ithub.io/chosen-broken-kept/#s10
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Uzzah's Hand and David's Dance. Read 2 
+ Samuel 6:1–15 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s11@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270709T194500
+DTEND;TZID=Pacific/Auckland:20270709T211500
+SUMMARY:Bible Study 11: You Won't Build Me a House
+DESCRIPTION:Session 11 of 20: You Won't Build Me a House\nStory: 2 Samuel
+  7:1–17 (NIV)\nPsalm: Psalm 2\n\nStudy notes: https://ordinaryet.github
+ .io/chosen-broken-kept/#s11
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: You Won't Build Me a House. Read 2 Samu
+ el 7:1–17 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s12@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270723T194500
+DTEND;TZID=Pacific/Auckland:20270723T211500
+SUMMARY:Bible Study 12: A Seat at the King's Table
+DESCRIPTION:Session 12 of 20: A Seat at the King's Table\nStory: 2 Samuel
+  9:1–13 (NIV)\nPsalm: Psalm 103\n\nStudy notes: https://ordinaryet.gith
+ ub.io/chosen-broken-kept/#s12
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: A Seat at the King's Table. Read 2 Samu
+ el 9:1–13 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s13@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270813T194500
+DTEND;TZID=Pacific/Auckland:20270813T211500
+SUMMARY:Bible Study 13: The King Who Stayed Home
+DESCRIPTION:Session 13 of 20: The King Who Stayed Home\nStory: 2 Samuel 1
+ 1:1–17 (NIV)\nPsalm: Psalm 32\n\nStudy notes: https://ordinaryet.github
+ .io/chosen-broken-kept/#s13
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The King Who Stayed Home. Read 2 Samuel
+  11:1–17 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s14@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270827T194500
+DTEND;TZID=Pacific/Auckland:20270827T211500
+SUMMARY:Bible Study 14: You Are the Man
+DESCRIPTION:Session 14 of 20: You Are the Man\nStory: 2 Samuel 12:1–14 
+ (NIV)\nPsalm: Psalm 51\n\nStudy notes: https://ordinaryet.github.io/chose
+ n-broken-kept/#s14
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s14
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: You Are the Man. Read 2 Samuel 12:1–1
+ 4 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s15@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270910T194500
+DTEND;TZID=Pacific/Auckland:20270910T211500
+SUMMARY:Bible Study 15: A Father's Silence
+DESCRIPTION:Session 15 of 20: A Father's Silence\nStory: 2 Samuel 13:20
+ –39 (NIV)\nPsalm: Psalm 13\n\nStudy notes: https://ordinaryet.github.io
+ /chosen-broken-kept/#s15
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: A Father's Silence. Read 2 Samuel 13:20
+ –39 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s16@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20270924T194500
+DTEND;TZID=Pacific/Auckland:20270924T211500
+SUMMARY:Bible Study 16: O My Son
+DESCRIPTION:Session 16 of 20: O My Son\nStory: 2 Samuel 15:1–14; 18:31
+ –33 (NIV)\nPsalm: Psalm 3\n\nStudy notes: https://ordinaryet.github.io/
+ chosen-broken-kept/#s16
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: O My Son. Read 2 Samuel 15:1–14; 18:3
+ 1–33 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s17@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20271008T194500
+DTEND;TZID=Pacific/Auckland:20271008T211500
+SUMMARY:Bible Study 17: The Long Road Back
+DESCRIPTION:Session 17 of 20: The Long Road Back\nStory: 2 Samuel 19:9–
+ 15 (NIV)\nPsalm: Psalm 40\n\nStudy notes: https://ordinaryet.github.io/ch
+ osen-broken-kept/#s17
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The Long Road Back. Read 2 Samuel 19:9
+ –15 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s18@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20271015T194500
+DTEND;TZID=Pacific/Auckland:20271015T211500
+SUMMARY:Bible Study 18: The LORD Is My Rock
+DESCRIPTION:Session 18 of 20: The LORD Is My Rock\nStory: 2 Samuel 22:1
+ –20 (NIV)\nPsalm: Psalm 18\n\nStudy notes: https://ordinaryet.github.io
+ /chosen-broken-kept/#s18
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s18
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: The LORD Is My Rock. Read 2 Samuel 22:1
+ –20 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s19@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20271112T194500
+DTEND;TZID=Pacific/Auckland:20271112T211500
+SUMMARY:Bible Study 19: Last Words to a Son
+DESCRIPTION:Session 19 of 20: Last Words to a Son\nStory: 1 Kings 2:1–1
+ 2 (NIV)\nPsalm: Psalm 37\n\nStudy notes: https://ordinaryet.github.io/cho
+ sen-broken-kept/#s19
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: Last Words to a Son. Read 1 Kings 2:1
+ –12 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chosen-broken-kept-2027-s20@holywordchurch.org.nz
+DTSTAMP:20261203T104441Z
+SEQUENCE:0
+DTSTART;TZID=Pacific/Auckland:20271126T194500
+DTEND;TZID=Pacific/Auckland:20271126T211500
+SUMMARY:Bible Study 20: A Kingdom That Will Never End
+DESCRIPTION:Session 20 of 20: A Kingdom That Will Never End\nStory: Luke 
+ 1:26–33; Acts 13:22–23 (NIV)\nPsalm: Psalm 110\n\nStudy notes: https:
+ //ordinaryet.github.io/chosen-broken-kept/#s20
+URL:https://ordinaryet.github.io/chosen-broken-kept/#s20
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friday's Bible study: A Kingdom That Will Never End. Read Luk
+ e 1:26–33; Acts 13:22–23 if you can.
+TRIGGER:-P3DT11H45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bible study tonight at 7:45pm
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
